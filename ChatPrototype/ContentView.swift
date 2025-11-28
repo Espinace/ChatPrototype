@@ -9,14 +9,20 @@ import SwiftUI
 
 struct ContentView: View {
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
+        VStack(spacing: 25) {
+            textChat("Ciao, mondo!", Color.cyan)
+            textChat("Come stai?", Color.teal)
         }
         .padding()
     }
+}
+
+func textChat(_ String: String, _ Color: Color) -> some View {
+   var text = "";
+    return Text(text)
+        .padding()
+        .background(Color, in: RoundedRectangle(cornerRadius: 8))
+        .shadow(radius: 5)
 }
 
 #Preview {
